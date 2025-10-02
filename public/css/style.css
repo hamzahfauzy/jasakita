@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+.sticky-main-nav {
+    display: none;
+}
+.hero-nav {
+    background-color: #f2f7f5;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    display: block;
+}
+.hero-nav a.navbar-brand {
+    font-size: 48px;
+    color: #4a6d3b;
+}
+.sticky-main-nav .navbar-nav,.hero-nav .navbar-nav {
+    gap:25px;
+}
+.sticky-main-nav a, .hero-nav .navbar-nav a {
+    font-weight: 600;
+}
+.hero {
+    background-color: #f2f7f5;
+    padding: 8rem 0;
+    padding-top: 2rem;
+}
+.hero h1 {
+    font-weight: bold;
+}
+.kategori-icon {
+    font-size: 2rem;
+}
+.footer {
+    background: #f9f9f9;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+.bg-icon{
+    background: #DCEDE7;
+    width: 50px;
+    margin: auto;
+}
+.bg-jasa-icon{
+    background: #DCEDE7;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-size:1.5rem;
+}
+
+.card-service {
+    transition: all 0.2s;
+}
+.card-service:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+.rating {
+    color: #ffc107;
+}
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.sticky-main-nav.nav-show {
+  display: block;
+}
+
+@media only screen and (max-width: 991.98px) {
+  .hero-nav {
+    display: none;
+  }
+  .sticky-main-nav {
+    display: block !important;
+  }
+  .sticky-main-nav.nav-show {
+    display: none;
+  }
+}

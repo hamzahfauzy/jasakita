@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Auth.astro'
+---
+<Layout>
+    <div>
+        <div class="form-container shadow">
+          <div class="mb-4 text-center">
+            <div class="brand">
+              <img src="assets/logo.png" alt="jasakita.id Logo" height="58">
+              Jasakita
+            </div>
+          </div>
+          <h4 class="text-center">Selamat datang</h4>
+          <p class="text-center">Silakan Login</p>
+
+          <button class="btn btn-google mb-3 mx-auto">
+            <img src="https://developers.google.com/identity/images/g-logo.png" width="20" class="me-2"> Lanjutkan dengan Google
+          </button>
+
+          <div class="text-center text-muted my-2">atau</div>
+
+          <form class="mx-auto">
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email anda">
+            </div>
+            <div class="mb-3">
+              <input type="password" class="form-control" placeholder="*****">
+            </div>
+            <button type="submit" class="btn btn-dark w-100">Login</button>
+          </form>
+
+          <div class="mt-3 text-center">
+            Belum punya akun? <a href="/register">Daftar sekarang</a>
+          </div>
+        </div>
+    </div>
+</Layout>

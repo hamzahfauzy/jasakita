@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasakita - Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-main-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-success" href="#">
+          <img src="assets/logo.png" alt="jasakita.id" width="24"
+            class="me-2">Jasakita
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Tentang
+                kami</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="register.html">Daftar</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="login.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg hero-nav">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <img src="assets/logo.png" alt="jasakita.id" height="97" class="me-2">
+          Jasakita
+        </a>
+        <div class="collapse navbar-collapse hero-navbar" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Tentang kami</a></li>
+            <li class="nav-item"><a class="nav-link" href="/register">Daftar</a></li>
+            <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero text-center position-relative">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 text-start">
+            <h1>Layanan terbaik & terlengkap bisa tersedia disini</h1>
+            <p>Jasa para profesional siap menyelesaikan permasalahan anda</p>
+            <a href="#" class="btn btn-dark mb-3">Ayo Gabung</a>
+          </div>
+          <div class="col-lg-6">
+            <img src="assets/tukang.jpg" alt="Tukang" class="w-100 object-fit-cover rounded" height="600px">
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Pencarian -->
+      <div
+        class="container"
+        style="backdrop-filter: opacity(0.77);margin-top:-20px;">
+        <div style="background: #18222EEB; max-width:85%;" class="text-white rounded text-start m-auto">
+          <div class="row mx-0">
+            <div class="col-md-5 p-4">
+              <label for="jasa" class="mb-2"> <i class="bi bi-search me-2"></i>
+                Jasa</label>
+              <select class="form-select bg-transparent text-light" id="jasa">
+                <option selected class="text-dark">Service TV</option>
+                <option class="text-dark">Service Elektronik</option>
+              </select>
+            </div>
+            <div class="col-md-5 p-4"
+              style="border-right: 1px solid #fff; border-left: 1px solid #fff;">
+              <label for="lokasi" class="mb-2"> <i class="bi bi-geo-alt me-2"></i>
+                Lokasi</label>
+              <select class="form-select bg-transparent text-light" id="lokasi">
+                <option selected class="text-dark">Terdekat</option>
+                <option class="text-dark">Aek Kenopan</option>
+              </select>
+            </div>
+            <div class="col-md-2 m-auto p-4">
+              <button class="btn btn-light w-100 btn-lg p-1">Temukan Jasa</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kategori -->
+    <div class="container py-4">
+      <h4 class="mb-4 text-center">Kategori</h4>
+      <div class="row row-cols-2 row-cols-md-4 row-cols-lg-6">
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-camera-video kategori-icon"></i></div>
+          <div>Alarm & CCTV</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-people kategori-icon"></i></div>
+          <div>Catering</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-bucket kategori-icon"></i></div>
+          <div>Cuci Karpet</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-calendar-event kategori-icon"></i></div>
+          <div>Event Organizer</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-tools kategori-icon"></i></div>
+          <div>Fotografi</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-camera-video kategori-icon"></i></div>
+          <div>Guru Les</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-people kategori-icon"></i></div>
+          <div>Instalasi Kanopi</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-bucket kategori-icon"></i></div>
+          <div>Jasa Pertukangan</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-calendar-event kategori-icon"></i></div>
+          <div>Kontraktor Bangunan</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-tools kategori-icon"></i></div>
+          <div>Kusen Pintu & Jendela</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-calendar-event kategori-icon"></i></div>
+          <div>Paket Service AC</div>
+        </div>
+        <div class="col text-center mb-4">
+          <div class="bg-icon mb-3"><i
+              class="bi bi-tools kategori-icon"></i></div>
+          <div>Service Elektronik</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kenapa jasakita.id -->
+    <div class="container py-4">
+      <h4 class="mb-4 text-center">Kenapa Harus cari jasa di jasakita.id</h4>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="fitur-box">
+            <div class="d-flex mb-2 gap-2 align-items-center">
+              <i
+                class="bg-jasa-icon bi bi-search"></i>
+              <strong>Pencarian Gampang</strong>
+            </div>
+            <p>Cukup ketik kebutuhanmu dan temukan mitra terdekat dalam hitungan
+              detik.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="fitur-box">
+            <div class="d-flex mb-2 gap-2 align-items-center">
+              <i
+                class="bg-jasa-icon bi bi-shield-check"></i>
+              <strong>Mitra Terverifikasi</strong>
+            </div>
+            <p>Semua penyedia jasa kami telah melewati proses verifikasi. Aman &
+              tepercaya.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="fitur-box">
+            <div class="d-flex mb-2 gap-2 align-items-center">
+              <i
+                class="bg-jasa-icon bi bi-chat-left-text"></i>
+              <strong>Chat Langsung</strong>
+            </div>
+            <p>Konsultasi dulu sebelum booking? Bisa! Langsung ngobrol via
+              chat.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="fitur-box">
+            <div class="d-flex mb-2 gap-2 align-items-center">
+              <i
+                class="bg-jasa-icon bi bi-geo-alt"></i>
+              <strong>Lokasi Akurat</strong>
+            </div>
+            <p>Cari tukang atau teknisi yang paling dekat dengan lokasimu.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="fitur-box">
+            <div class="d-flex mb-2 gap-2 align-items-center">
+              <i
+                class="bg-jasa-icon bi bi-cash"></i>
+              <strong>Harga Transparan</strong>
+            </div>
+            <p>Biaya tertera jelas sebelum kamu order. Tanpa kejutan biaya
+              tambahan.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="fitur-box">
+            <div class="d-flex mb-2 gap-2 align-items-center">
+              <i
+                class="bg-jasa-icon bi bi-star"></i>
+              <strong>Review Asli</strong>
+            </div>
+            <p>Lihat ulasan pengguna lain sebelum kamu memilih.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyek Kami -->
+    <div class="container py-4">
+      <h4 class="mb-4 text-center">Proyek yang kami kerjakan</h4>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="assets/proyek1.jpg" class="object-fit-cover"
+              alt="Proyek 1"
+              height="500px">
+            <div
+              class="card-body position-absolute pb-4 pt-5 fw-bold text-center"
+              style="bottom:0; left:0; right:0; background: linear-gradient(to top,#18222EEB, transparent); backdrop-filter: opacity(0.77); color: white;">
+              <p class="card-text">Perbaikan rumah Pak Sapto</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="assets/proyek2.jpg" class="object-fit-cover"
+              alt="Proyek 2" height="500px">
+            <div
+              class="card-body position-absolute pb-4 pt-5 fw-bold text-center"
+              style="bottom:0; left:0; right:0; background: linear-gradient(to top,#18222EEB, transparent); backdrop-filter: opacity(0.77); color: white;">
+              <p class="card-text">Dekorasi rumah Ibu Andin</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="assets/proyek3.png" class="object-fit-cover"
+              alt="Proyek 3" height="500px">
+            <div
+              class="card-body position-absolute pb-4 pt-5 fw-bold text-center"
+              style="bottom:0; left:0; right:0; background: linear-gradient(to top,#18222EEB, transparent); backdrop-filter: opacity(0.77); color: white;">
+              <p class="card-text">Servicer TV Pak Rico</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-4">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <img src="assets/kuli.png" alt="Kuli"
+            class="w-100 object-fit-cover rounded"
+            style="border-end-end-radius: 100px !important; object-position: left;"
+            height="650px">
+        </div>
+        <div class="col-md-6 m-auto">
+          <h2>Mau jadi penyedia Jasa?</h2>
+          <p>Kami akan menghubungkan Anda dengan customer sehingga Anda dapat meningkatkan kinerja bisnis Anda.</p>
+          <button class="btn btn-dark">Daftar Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <h5>jasakita.id</h5>
+            <a href="#" class="text-dark text-decoration-none">Tentang
+              Kami</a><br>
+            <a href="#" class="text-dark text-decoration-none">Blog</a>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h5>Cari Penyedia Jasa</h5>
+            <a href="#" class="text-dark text-decoration-none">Cari Penyedia
+              Jasa</a><br>
+            <a href="#" class="text-dark text-decoration-none">Lihat Layanan</a>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h5>Jadi Penyedia Jasa</h5>
+            <a href="#" class="text-dark text-decoration-none">Syarat dan
+              Ketentuan</a><br>
+            <a href="#" class="text-dark text-decoration-none">Daftar
+              Sekarang</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Hubungi Kami</h5>
+            hallo.jasakita.id@gmail.com<br>
+            0822-7766-5511
+          </div>
+        </div>
+        <div class="mt-5 row">
+          <div class="col-md-9 mb-3">
+            <img src="assets/logo.png" alt="jasakita.id" width="24"
+              class="me-2">
+            &copy; jasakita.id 2025
+          </div>
+          <div class="col-md-3">
+            <a href="#"
+              class="text-secondary text-decoration-none me-3">Kebijakan
+              Privasi</a>
+            <a href="#" class="text-secondary text-decoration-none">Syarat
+              Penggunaan</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script is:inline src="js/script.js"></script>
+  </body>
+</html>
+
