@@ -1,47 +1,154 @@
 ---
-import Layout from '../layouts/Auth.astro'
+import Layout from "../layouts/Auth.astro";
+import axios from "axios";
+export const prerender = false;
+
+const errors = { name: "", email: "", password: "", phone: "" };
+var globalError = "";
+if (Astro.request.method === "POST") {
+  try {
+    const data = await Astro.request.formData();
+    const name = data.get("name");
+    const email = data.get("email");
+    const password = data.get("password");
+    const password_confirmation = data.get("password_confirmation");
+    const phone = data.get("phone");
+
+    if (typeof name !== "string" || name.length < 1) {
+      errors.name += "Please enter a name. ";
+    }
+    if (typeof email !== "string") {
+      errors.email += "Email is not valid. ";
+    }
+    if (typeof password !== "string" || password.length < 8) {
+      errors.password += "Password must be at least 8 characters. ";
+    }
+    if (typeof phone !== "string") {
+      errors.phone += "Phone number is not valid. ";
+    }
+    if (password !== password_confirmation) {
+      errors.password += "Password confirmation does not match. ";
+    }
+    const hasErrors = Object.values(errors).some((msg) => msg);
+    if (!hasErrors) {
+      const response = await await axios.post(
+        "http://127.0.0.1:8000/api/v1/register",
+        {
+          name: name,
+          phone: phone,
+          email: email,
+          password: password,
+          password_confirmation: password_confirmation,
+        }
+      );
+
+      const data = await response.data;
+      const user = data.data.user;
+      const token = data.data.access_token;
+
+      console.log("data:", data);
+      console.log("token:", token);
+
+      Astro.cookies.set("token", token);
+      Astro.cookies.set("user", user);
+      Astro.redirect("/result");
+    }
+  } catch (error: any) {
+    console.error("error:", error.response.data);
+    globalError = error.response.data.message;
+  }
+}
 ---
 
 <Layout>
-    <div>
-        <div class="form-container shadow">
-          <div class="mb-4 text-center">
-            <div class="brand">
-              <img src="assets/logo.png" alt="jasakita.id Logo" height="58">
-              Jasakita
-            </div>
-          </div>
-          <h4 class="text-center">Selamat datang</h4>
-          <p class="text-center">Buat akun & cari jasa kebutuhan anda</p>
-
-          <button class="btn btn-google mx-auto mb-3">
-            <img src="https://developers.google.com/identity/images/g-logo.png"width="20" class="me-2"> Lanjutkan dengan Google
-          </button>
-
-          <div class="text-center text-muted my-2">atau</div>
-
-          <form class="mx-auto" method="POST">
-            <div class="mb-3">
-              <input type="text" class="form-control" placeholder="Nama">
-            </div>
-            <div class="mb-3">
-              <input type="text" class="form-control" placeholder="No Telepon">
-            </div>
-            <div class="mb-3">
-              <input type="email" class="form-control" placeholder="Email">
-            </div>
-            <div class="mb-3">
-              <input type="password" class="form-control" placeholder="Kata sandi">
-            </div>
-            <div class="mb-3">
-              <input type="password" class="form-control" placeholder="Konfirmasi kata sandi">
-            </div>
-            <button type="submit" class="btn btn-dark w-100">Daftar</button>
-          </form>
-
-          <div class="mt-3 text-center">
-            Sudah punya akun? <a href="/login">Masuk</a>
-          </div>
+  <div>
+    <div class="form-container shadow">
+      <div class="mb-4 text-center">
+        <div class="brand">
+          <img src="assets/logo.png" alt="jasakita.id Logo" height="58" />
+          Jasakita
         </div>
       </div>
+      <h4 class="text-center">Selamat datang</h4>
+      <p class="text-center">Buat akun & cari jasa kebutuhan anda</p>
+
+      <button class="btn btn-google mx-auto mb-3">
+        <img
+          src="https://developers.google.com/identity/images/g-logo.png"
+          width="20"
+          class="me-2"
+        /> Lanjutkan dengan Google
+      </button>
+
+      <div class="text-center text-muted my-2">atau</div>
+
+      <form class="mx-auto" method="POST">
+        {
+          globalError && (
+            <div class="alert alert-danger" role="alert">
+              {globalError}
+            </div>
+          )
+        }
+
+        <div class="mb-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Nama"
+            name="name"
+          />
+          <span class="text-danger text-md"
+            >{errors.name && <p>{errors.name}</p>}</span
+          >
+        </div>
+        <div class="mb-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="No Telepon"
+            name="phone"
+          />
+          <span class="text-danger text-md"
+            >{errors.phone && <p>{errors.phone}</p>}</span
+          >
+        </div>
+        <div class="mb-3">
+          <input
+            type="email"
+            class="form-control"
+            placeholder="Email"
+            name="email"
+          />
+          <span class="text-danger text-md"
+            >{errors.email && <p>{errors.email}</p>}</span
+          >
+        </div>
+        <div class="mb-3">
+          <input
+            type="password"
+            class="form-control"
+            placeholder="Kata sandi"
+            name="password"
+          />
+          <span class="text-danger text-md"
+            >{errors.password && <p>{errors.password}</p>}</span
+          >
+        </div>
+        <div class="mb-3">
+          <input
+            type="password"
+            class="form-control"
+            placeholder="Konfirmasi kata sandi"
+            name="password_confirmation"
+          />
+        </div>
+        <button type="submit" class="btn btn-dark w-100">Daftar</button>
+      </form>
+
+      <div class="mt-3 text-center">
+        Sudah punya akun? <a href="/login">Masuk</a>
+      </div>
+    </div>
+  </div>
 </Layout>
